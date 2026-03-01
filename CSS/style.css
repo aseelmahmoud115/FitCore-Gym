@@ -1,0 +1,487 @@
+/*=========== Global Styles ===========*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #111827;
+    background-color: #ffffff;
+}
+
+.container {
+    max-width: 1100px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* =========== Hero Section =========== */
+#hero {
+    background-color: #f9f9f9;
+    padding: 50px 0;
+}
+
+.hero-content,
+.hero-image {
+    display: inline-block;
+    vertical-align: top;
+    font-size: 16px;
+}
+
+.hero-content {
+    width: 55%;
+    padding-right: 40px;
+}
+
+.hero-content h1 {
+    font-size: 55px;
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    color: #666;
+}
+
+.hero-action button {
+    padding: 14px 30px;
+    font-size: 20px;
+    font-weight: 500;
+    border-radius: 10px;
+    margin-right: 12px;
+}
+
+.hero-action .btn-primary {
+    background-color: black;
+    color: white;
+    border: none;
+}
+
+.hero-action .btn-secondary {
+    background-color: transparent;
+    border: 1px solid #cfd4dc;
+    color: #111827;
+}
+
+.hero-image {
+    width: 40%;
+}
+
+.hero-image img {
+    max-width: 100%;
+    display: block;
+    border-radius: 20px;
+}
+
+/* =========== why-choose-us Section =========== */
+#why-choose-us {
+    padding: 50px 0;
+}
+
+.title {
+    text-align: center;
+    width: 100%;
+}
+
+.icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 12px;
+    margin: 0 auto 20px;
+    padding-top: 15px;
+}
+
+.inner {
+    width: 22px;
+    height: 22px;
+    background: white;
+    margin: auto;
+}
+
+.inner-square {
+    border-radius: 6px;
+}
+
+.inner-circle {
+    border-radius: 50%;
+}
+
+.icon-blue {
+    background: #2563eb;
+}
+
+.icon-green {
+    background: #059669;
+}
+
+.icon-purple {
+    background: #9333ea;
+}
+
+.benefit-cards {
+    text-align: center;
+    font-size: 0;
+}
+
+.benefit-cards .card {
+    width: 31%;
+    display: inline-block;
+    border-radius: 16px;
+    vertical-align: top;
+    margin: 0 1%;
+    padding: 35px 25px;
+    text-align: center;
+    font-size: 16px;
+    min-height: 250px;
+}
+
+.benefit-cards .card h3 {
+    font-size: 20px;
+    margin: 15px 0;
+}
+
+.benefit-cards .card p {
+    font-size: 12px;
+    line-height: 1.8;
+    color: #666;
+}
+
+.blue-card {
+    background-color: #dbe7f4;
+}
+
+.green-card {
+    background-color: #d9f0e4;
+}
+
+.purple-card {
+    background-color: #ebe1f4;
+}
+
+.more-benefits {
+    margin-top: 30px;
+}
+
+.more-benefits .image,
+.more-benefits .content {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.more-benefits .image {
+    width: 50%;
+}
+
+.more-benefits .image img {
+    width: 100%;
+    border-radius: 16px;
+}
+
+.more-benefits .content {
+    width: 43%;
+    margin-left: 4%;
+}
+
+.more-benefits .content h3 {
+    font-size: 30px;
+    font-weight: 800;
+    margin-bottom: 25px;
+}
+
+.feature {
+    border-left: 4px solid black;
+    line-height: 1.6;
+    padding-left: 18px;
+    margin-bottom: 22px;
+}
+
+.more-benefits .content .feature h4 {
+    font-size: 18px;
+}
+
+.more-benefits .content .feature p {
+    color: #666;
+    font-size: 13px;
+}
+
+/* =========== Social Proof & Testimonials Section =========== */
+#testimonials {
+    background-color: #f9f9f9;
+    padding: 50px 0;
+}
+
+.reviews {
+    width: 100%;
+}
+
+.reviews .card {
+    float: left;
+    width: 29%;
+    margin-right: 3%;
+    padding: 20px;
+    border: 1.5px solid #cfd8e3;
+    background-color: #d9f0e4;
+    border-radius: 16px;
+    box-sizing: border-box;
+    min-height: 280px;
+}
+
+.clr-fix {
+    clear: both;
+}
+
+.card-header .author-image,
+.card-header .author-info {
+    display: inline-block;
+    vertical-align: top;
+}
+
+.author-image img {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+}
+
+.author-info {
+    margin-left: 10px;
+}
+
+.card-header .author-info h4,
+.card-body p {
+    font-size: 15px;
+    font-weight: 400;
+    color: #374151;
+    margin: 0;
+    line-height: 1.4;
+}
+
+.statistics {
+    width: 94%;
+    margin-top: 25px;
+    background-color: #eef1f4;
+    padding: 35px 0px;
+    border-radius: 16px;
+}
+
+.sta-box {
+    float: left;
+    width: 25%;
+    text-align: center;
+}
+
+.sta-box h5 {
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.sta-box p {
+    font-size: 15px;
+    color: #444;
+    margin: 0;
+}
+
+.clr-fix {
+    clear: both;
+}
+
+/* =========== Membership Form Section =========== */
+#membership-form form {
+    background-color: #f9f9f9;
+    padding: 30px;
+    border-radius: 16px;
+    width: 60%;
+    margin: auto;
+    box-sizing: border-box;
+}
+
+form .form-group {
+    width: 100%;
+}
+
+.first-name,
+.last-name {
+    float: left;
+    width: 48%;
+    box-sizing: border-box;
+}
+
+.last-name {
+    float: right;
+}
+
+.clr-fix {
+    clear: both;
+}
+
+form input,
+form select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px 12px;
+    font-size: 16px;
+    margin-top: 6px;
+    border: 1px solid #cfd8e3;
+    border-radius: 6px;
+}
+
+.email,
+.phone,
+.membership,
+.fitness-goals {
+    margin-top: 15px;
+}
+
+form button {
+    width: 100%;
+    margin-top: 18px;
+    padding: 16px;
+    background-color: black;
+    color: white;
+    font-size: 20px;
+    font-weight: 700;
+    border-radius: 8px;
+    border: none;
+    box-sizing: border-box;
+}
+
+form p {
+    text-align: center;
+    font-size: 12px;
+    color: #666;
+    margin-top: 12px;
+}
+
+/* =========== Footer Section =========== */
+#footer {
+    background-color: #06142d;
+    color: #d5d8e0;
+    padding: 50px 0px;
+}
+
+.content {
+    width: 100%;
+}
+
+.content div {
+    float: left;
+    box-sizing: border-box;
+}
+
+.footer-info {
+    width: 45%;
+    margin-right: 5%;
+    margin-bottom: 35px;
+}
+
+.footer-info h2 {
+    color: #fff;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.footer-info p {
+    font-size: 15px;
+    line-height: 1.4;
+}
+
+.social a {
+    display: inline-block;
+    color: #d8dbe3;
+    text-decoration: none;
+    margin-right: 15px;
+}
+
+.quick-links h3,
+.contact-info h3 {
+    color: #fff;
+    font-size: 16px;
+}
+
+.quick-links {
+    width: 20%;
+    margin-right: 5%;
+    margin-bottom: 35px;
+}
+
+.quick-links a {
+    display: block;
+    color: #aeb4c2;
+    text-decoration: none;
+    margin: 10px 0;
+    font-size: 15px;
+    padding-top: 5px;
+    line-height: 1.3;
+}
+
+.contact-info {
+    width: 25%;
+    line-height: 1.5;
+    font-size: 15px;
+    margin-bottom: 35px;
+}
+
+.contact-info b {
+    color: whitesmoke;
+    font-size: 14px;
+}
+
+.contact-info p {
+    padding-bottom: 1px;
+    padding-top: 8px;
+}
+
+.contact-info a {
+    color: #aeb4c2;
+    text-decoration: none;
+}
+
+.clr-fix {
+    clear: both;
+}
+
+.footer-info p,
+.footer-info .social a,
+.quick-links a,
+.contact-info p {
+    color: #aeb4c2;
+}
+
+#footer hr {
+    width: 100%;
+    border: none;
+    border-top: 1px solid #7f8aa3;
+    margin: 50px 0 25px;
+}
+
+.copyright {
+    width: 100%;
+}
+
+.copyright .copy {
+    float: left;
+    color: #7f8aa3;
+    font-size: 13px;
+}
+
+.copyright .links {
+    float: right;
+}
+
+.copyright .links a {
+    color: #7f8aa3;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 13px;
+}
+
+.clr-fix {
+    clear: both;
+}
